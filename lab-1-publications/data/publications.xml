@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<library>
+  <authors>
+    <author id="1" name="Автор А" affiliation="МГТУ «СТАНКИН»" />
+    <author id="2" name="Автор Б" affiliation="Исследовательская лаборатория" />
+  </authors>
+  <publications>
+    <publication id="101" title="Анализ научных данных" year="2026" journal="Учебный журнал" doi="10.0000/example.101" kind="article">
+      <author ref="1" />
+      <author ref="2" />
+    </publication>
+    <publication id="102" title="Модели цифровой библиотеки" year="2026" conference="Студенческой конференции" kind="conference">
+      <author ref="1" />
+    </publication>
+  </publications>
+</library>
