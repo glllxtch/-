@@ -1,0 +1,5 @@
+body { color: #369; background: #AABBCC; }
+.alpha { color: #F08C; border-color: #11223344; }
+Повторный цвет: #369.
+Ошибки: #12 #12345 #1234567 #123456789 #GGG #aabbccZZ.
+Часть слова: имя#abc и #abc_def не считаются отдельным цветом.
